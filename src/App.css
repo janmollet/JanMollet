@@ -177,6 +177,20 @@ main {
   height: 90%;
 }
 
+.project-detail figure {
+  text-align: center;
+}
+
+.project-detail figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.project-detail figure figcaption {
+  text-align: center;
+}
+
 
 .row > .col {
   position: relative;

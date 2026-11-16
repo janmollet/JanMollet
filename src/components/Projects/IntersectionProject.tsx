@@ -92,6 +92,9 @@ function IntersectionProject() {
     </div>
         
         <h3 className="section-titles-projects_minimal"> TRAFFIC VOLUME COUNT AND SIGNAL TIME 2018 AND 2025</h3>
+
+        <p>The traffic volume counts per lane were collected in 2018 and the signal time in 2018 were collected in 2018 and 2025 to adjust the signal time to the 
+          actual traffic conditions. Since we could not find traffic volume data for 2025, we used the 2018 data as a proxy.</p>
         <div className='margin_top_defined'>
             <h4  className='text-center'> Traffic Volume Count</h4>
             <img className='image_projects' src={volume_counts} alt="volume_counts" />
@@ -111,28 +114,44 @@ function IntersectionProject() {
         </div>
 
         <h3 className="section-titles-projects"> SENSITIVITY ANALYSIS</h3>
+<p>The first step was to optimize the actual signal timing in 2025 based on the traffic volume counts of 2018 to improve the intersection's performance.
+  Afterward, a sensitivity analysis was conducted to evaluate how changes in traffic volumes across different lanes affect the overall intersection performance. We used a different
+   multiplier for each scenario to simulate various traffic conditions. The results of the sensitivity analysis are presented below, showing the optimized signal time and the corresponding average delays for each scenario.</p>
 
       <div className="container">
   <div className="row">
     <div className="col">
       <img className='image_projects_grid' src={optimized} alt="optimized" />
-      <h2 className='floating-title'>HOLA</h2>
+      <h2 className='floating-title'>OPTIMIZED SIGNAL TIME</h2>
     </div>
     <div className="col">
       <img className='image_projects_grid' src={zero_point_nine} alt="zero_point_nine" />
-      <h2 className='floating-title'>HOLA</h2>
+      <h2 className='floating-title'>0.9</h2>
     </div>
     <div className="w-100"></div>
     <div className="col">
       <img className='image_projects_grid' src={one_point_three} alt="one_point_three" />
-      <h2 className='floating-title'>HOLA</h2>
+      <h2 className='floating-title'>1.3</h2>
     </div>
     <div className="col">
       <img className='image_projects_grid' src={one_point_five_point_nine} alt="one_point_five_point_nine" />
-      <h2 className='floating-title'>HOLA</h2>
+      <h2 className='floating-title'>1.5 NB/SB and 0.9 EB/WB</h2>
     </div>
   </div>
 </div>
+
+<h3 className="section-titles-projects"> CONCLUSIONS</h3>
+<p>Focusing on maximizing signal timing to enhance operational efficiency, this paper offered
+a thorough assessment of the Roxbury Crossing junction. Important results indicate
+that using the suggested signal timing changes caused a 10.8% decrease in delay and
+raised the intersection’s Level of Service from grade F to E. These findings verify that,
+even under complicated traffic patterns, focused signal timing improvements can greatly
+reduce congestion and enhance performance.
+Apart from the obvious advantages, this study emphasizes the need for ongoing monitoring and adaptive signal control. Particularly along the Northbound and Southbound
+approaches, the sensitivity study showed how rapidly performance could decline under
+fluctuating demand. These results support including data-driven updates and adaptive
+signal control techniques to guarantee the intersection keeps operating effectively as conditions change.
+</p>
 
       </div>
 
