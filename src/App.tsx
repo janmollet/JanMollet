@@ -1,6 +1,7 @@
-
 import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+import ScrollToTop from './components/ScrollToTop';
 
 import About from './components/About';
 import Projects from './components/Projects';
@@ -27,23 +28,24 @@ function Home() {
 function App() {
   return (
     <BrowserRouter basename="/JanMollet">
-      
-<header className="navbar">
-  <div className="navbar__inner">
-    <a href="/JanMollet/#about" className="navbar__logo">
-      JAN MOLLET
-    </a>
 
-    <nav>
-      <a href="/JanMollet/#about">About</a>
-      <a href="/JanMollet/#experience">Experience</a>
-      <a href="/JanMollet/#projects">Projects</a>
-      <a href="/JanMollet/#resume">Resume</a>
-      <a href="/JanMollet/#collaborate">Collaborate</a>
-    </nav>
-  </div>
-</header>
+      <ScrollToTop />
 
+      <header className="navbar">
+        <div className="navbar__inner">
+          <a href="/JanMollet/#about" className="navbar__logo">
+            JAN MOLLET
+          </a>
+
+          <nav>
+            <a href="/JanMollet/#about">About</a>
+            <a href="/JanMollet/#experience">Experience</a>
+            <a href="/JanMollet/#projects">Projects</a>
+            <a href="/JanMollet/#resume">Resume</a>
+            <a href="/JanMollet/#collaborate">Collaborate</a>
+          </nav>
+        </div>
+      </header>
 
       <Routes>
         <Route path="/" element={<Home />} />
@@ -54,6 +56,7 @@ function App() {
         <Route path="/projects/taxi" element={<TaxiProject />} />
         <Route path="/projects/melanoma" element={<MelanomaProject />} />
       </Routes>
+
     </BrowserRouter>
   );
 }

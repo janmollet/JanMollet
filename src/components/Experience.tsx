@@ -46,7 +46,7 @@ const experiences = [
   },
   {
     company: "Tais Events",
-    role: "Hostess",
+    role: "Hosting",
     location: "Catalonia, Spain",
     date: "May 2022 – May 2023",
     description:
